@@ -176,14 +176,14 @@ A safe, legal test target is [http://testphp.vulnweb.com](http://testphp.vulnweb
 
 ---
 
-## 📜 License
+##License
 
 MIT License — see [LICENSE](LICENSE) for details.
 
 ---
 
-## 🙋 Author
+## Author
 
-Built by **[Your Name]** — originally ported from a Java CLI scanner to a full-stack web application.
+Built by Sravanthi N — originally ported from a Java CLI scanner to a full-stack web application.
 
-Connect: [LinkedIn](https://linkedin.com) | [GitHub](https://github.com)
+Connect: [LinkedIn](https://linkedin.com/in/sravanthi-nidugurty-00711a2a1) | [GitHub](https://github.com/Sravanthi-08N)
